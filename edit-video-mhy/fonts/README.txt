@@ -1,0 +1,1 @@
+﻿Phudu — Google Fonts, SIL Open Font License 1.1 (https://fonts.google.com/specimen/Phudu). Tên dùng trong .ass: "Phudu" (Regular/Bold với \b1), "Phudu Medium", "Phudu SemiBold", "Phudu ExtraBold", "Phudu Black".
