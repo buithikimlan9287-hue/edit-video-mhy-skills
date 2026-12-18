@@ -18,6 +18,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 VIDEO_EXT = {".mp4", ".mov", ".mkv", ".m4v", ".avi", ".webm"}
+# Font Phudu đi kèm skill → chạy được cả Windows lẫn Mac (dấu ":" phải escape trong ffmpeg)
+FONT = (HERE.parent / "fonts" / "Phudu-500.ttf").as_posix().replace(":", "\\:")
 
 
 def ff(name):
@@ -42,7 +44,8 @@ def main():
 
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-    os.environ.setdefault("HF_HOME", r"D:\Edit video MHY\.tools\hf")
+    if os.name == "nt":  # Windows: để cache model trên ổ D; Mac/Linux dùng cache mặc định (~/.cache/huggingface)
+        os.environ.setdefault("HF_HOME", r"D:\Edit video MHY\.tools\hf")
     os.environ["HF_HUB_DISABLE_XET"] = "1"
     os.environ["HF_HUB_DISABLE_SYMLINKS_WARNING"] = "1"
     py = [sys.executable, "-I", "-X", "utf8"]
@@ -68,7 +71,7 @@ def main():
         cols = 8
         rows = max(1, int(dur // 2) // cols + 1)
         subprocess.run([ffmpeg, "-v", "error", "-y", "-i", str(p), "-vf",
-                        "fps=1/2,scale=160:-1,drawtext=fontfile='C\\:/Windows/Fonts/arial.ttf':text='%{pts\\:hms}':"
+                        f"fps=1/2,scale=160:-1,drawtext=fontfile='{FONT}':text='%{{pts\\:hms}}':"
                         f"x=4:y=4:fontsize=16:fontcolor=yellow:box=1:boxcolor=black@0.6,tile={cols}x{rows}",
                         "-frames:v", "1", str(out / "sheets" / f"{p.stem}.jpg")])
         for k, frac in enumerate((0.1, 0.35, 0.6, 0.85), 1):

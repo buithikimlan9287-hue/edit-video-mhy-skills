@@ -8,7 +8,7 @@ description: Nếp làm việc của người dùng — PHẢI đọc đầu ti�
 Đọc và tuân thủ toàn bộ mục dưới đây trước khi làm bất cứ việc gì trong phiên.
 
 ## 1. Giao tiếp
-- Luôn trả lời bằng **tiếng Việt**, ngắn gọn, đi thẳng vào việc.
+- Luôn trả lời bằng **tiếng Việt**, ngắn gọn, đi thẳng vào việc. Người dùng không đọc được câu dài: **tối đa 3–5 dòng, chữ đơn giản, ít bảng/mục**; chi tiết để trong file và chỉ nói "xem file X".
 - Thuật ngữ kỹ thuật giữ nguyên tiếng Anh khi cần, giải thích ngắn nếu khó hiểu.
 - Khi có nhiều cách làm: đưa ra **một đề xuất** kèm lý do, không liệt kê dài dòng.
 - Chỉ hỏi lại khi thật sự cần quyết định của người dùng; còn lại tự chọn phương án hợp lý và nói rõ đã chọn gì.
