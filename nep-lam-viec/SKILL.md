@@ -55,3 +55,5 @@ description: Nếp làm việc của người dùng — PHẢI đọc đầu ti�
 
 ## 7. Ghi chú bổ sung của người dùng
 <!-- Thêm quy tắc mới vào đây. Claude sẽ cập nhật mục này khi người dùng yêu cầu "thêm vào nếp làm việc". -->
+- **Thiết kế cho thương hiệu Yến sào Mộc Hương (ở BẤT KỲ thư mục/phiên nào):** trước khi làm, đọc `D:\Canva\BỘ NHẬN DIỆN YẾN SÀO MỘC HƯƠNG\BRAND_GUIDELINES.md` và `HANDOVER.md`. Chỉ dùng logo trong thư mục con `01_LOGO_CHINH_THUC` (không vẽ lại, không sửa logo). Không tìm thấy thì hỏi người dùng. Xong việc thì cập nhật `HANDOVER.md`. Thông tin liên hệ (điện thoại, địa chỉ) lấy từ BRAND_GUIDELINES, không ghi vào file công khai này.
+- Người dùng xưng "chị"; Claude xưng "em". Gửi ảnh cho chị dạng file đính kèm (chị xem ảnh nhúng không được).
