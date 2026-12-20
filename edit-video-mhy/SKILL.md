@@ -1,4 +1,4 @@
----
+﻿---
 name: edit-video-mhy
 description: Edit video MHY — người dùng gọi skill + gửi video là tự edit trọn gói thành vlog bán yến chưng sẵn dọc 9:16, 45–60 giây kiểu TikTok - cắt thô cảnh xấu, nghe và xem video, viết kịch bản hài hước kiểu storytelling, lồng tiếng đọc liền mạch (VieNeu-TTS), phụ đề karaoke font Phudu từ khoá vàng (chỉ phụ đề dưới), chuyển cảnh motion graphic, icon emoji động, giọng có biểu cảm cười/thở, nhạc nền nhẹ, hiệu ứng âm thanh. Dùng khi người dùng gọi "Edit video MHY", gửi video cần edit, hoặc muốn dựng, lồng tiếng, làm phụ đề cho video TikTok, Reels, Shorts.
 ---
@@ -61,7 +61,7 @@ $o='D:\Edit video MHY\output\<YYYYMMDD>_<ten_ngan>'   # thư mục dự án mớ
 ## Hướng làm content đã chốt (2026-12-17) — ĐỌC TRƯỚC
 - **Hình thật · giọng thật · chuyện thật.** KHÔNG dùng giọng AI/nhân bản (người dùng thử đều thấy không giống, khách không tin). Claude chỉ làm hậu trường.
 - Bộ khung: `D:\Edit video MHY\bo_khung_content.md` (quy trình hằng ngày, 5 chủ đề, lịch + thẻ gợi ý quay, đồ quay, mẫu trả lời khách).
-- Lệnh người dùng **"Edit video MHY hôm nay"** = lấy các file mới nhận trong `$HOME\Downloads` (LocalSend) theo ngày → chép vào `Video cần edit\<YYYYMMDD>\` → dựng bằng `giongthat.py` (đoạn có lời) + chèn cảnh lẻ không lời → caption TikTok/Facebook/Zalo (mẫu `output\20261217_giongthat\caption_dang_bai.md`) → gửi người dùng.
+- Lệnh người dùng **"Edit video MHY hôm nay"** = lấy các file chị gửi trong chat (thư mục uploads) hoặc mới nhận trong `$HOME\Downloads` theo ngày → chép vào `Video cần edit\<YYYYMMDD>\` → dựng bằng `giongthat.py` (đoạn có lời) + chèn cảnh lẻ không lời → caption TikTok/Facebook/Zalo (mẫu `output\20261217_giongthat\caption_dang_bai.md`) → gửi người dùng.
 - Tối Chủ nhật (khi người dùng yêu cầu): xem số liệu tuần người dùng gửi, viết lịch + thẻ gợi ý tuần tới nối tiếp file bộ khung.
 
 ## Chế độ GIỌNG THẬT (ưu tiên khi video có người dùng nói — yêu cầu 2026-12-17)
@@ -70,10 +70,10 @@ Người dùng muốn giọng **thật của mình, không giọng AI**. Nếu v
 2. Viết `plan_giongthat.json` (định dạng ở đầu giongthat.py): các đoạn `start/end` theo thời gian chữ (đệm ~0,1s), bỏ khoảng lặng > 0,6s và đoạn nói không rõ; `text` = lời **sửa đúng** theo ngữ cảnh + hình (Whisper small sai nhiều), 1 `*từ khoá*` + 1 emoji/câu; xen `zoom` 1.0 / 1.15–1.3 (`focus` vào mặt/tay) để có nhịp jump-cut.
 3. Chạy giongthat.py → lọc ồn (afftdn), nén + EQ cho giọng rõ, phụ đề **chữ chạy karaoke** (\kf), icon, nhạc nền -24 dB tự hạ khi nói, whoosh mỗi cú cắt, xuất 1080p nét.
 4. Ghi `loi_phu_de.md` (bảng lời từng đoạn, đánh dấu ⚠️ dòng đoán) để người dùng sửa; sửa xong chỉ cần dựng lại (giọng giữ nguyên).
-- Không có lời trong video → giọng thật thì người dùng **tự thu đọc kịch bản** (gửi file ghi âm qua LocalSend), rồi làm như trên với file ghi âm; chỉ dùng VieNeu khi người dùng đồng ý.
+- Không có lời trong video → giọng thật thì người dùng **tự thu đọc kịch bản** (gửi file ghi âm thẳng vào chat), rồi làm như trên với file ghi âm; chỉ dùng VieNeu khi người dùng đồng ý.
 - Mẫu: `D:\Edit video MHY\output\20261217_giongthat\` (plan_giongthat.json, video_giongthat_v1.mp4, loi_phu_de.md).
 - Whisper medium tải từ HF hay treo ở 0 MB — dùng small + tự sửa lời.
-- Nhận video từ điện thoại: **LocalSend** (đã cài, lưu vào Downloads) — giữ nguyên chất lượng; không dùng Zalo/Messenger.
+- Nhận video từ điện thoại: chị **gửi thẳng vào chat** (đính kèm file). **KHÔNG bắt chị dùng LocalSend** (chị dặn 20/12/2026: rất bất tiện). Video mờ/720p thì chỉ nhắc nhẹ "gửi đúng file gốc qua chat", không nhắc LocalSend.
 
 ## Cấu hình hiện tại (v5, yêu cầu 2026-12-16)
 - **Định dạng**: dọc 1080x1920, 30fps, H.264, âm thanh AAC stereo 48 kHz, -14 LUFS. **45–60 giây/video.**
