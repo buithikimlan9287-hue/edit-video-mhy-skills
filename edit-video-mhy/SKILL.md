@@ -73,7 +73,7 @@ Người dùng muốn giọng **thật của mình, không giọng AI**. Nếu v
 - Không có lời trong video → giọng thật thì người dùng **tự thu đọc kịch bản** (gửi file ghi âm thẳng vào chat), rồi làm như trên với file ghi âm; chỉ dùng VieNeu khi người dùng đồng ý.
 - Mẫu: `D:\Edit video MHY\output\20261217_giongthat\` (plan_giongthat.json, video_giongthat_v1.mp4, loi_phu_de.md).
 - Whisper medium tải từ HF hay treo ở 0 MB — dùng small + tự sửa lời.
-- Nhận video từ điện thoại: chị **gửi thẳng vào chat** (đính kèm file). **KHÔNG bắt chị dùng LocalSend** (chị dặn 20/12/2026: rất bất tiện). Video mờ/720p thì chỉ nhắc nhẹ "gửi đúng file gốc qua chat", không nhắc LocalSend.
+- Nhận video từ điện thoại: chị **gửi thẳng vào chat** (đính kèm file). **KHÔNG bắt chị dùng LocalSend** (chị dặn 20/12/2026: rất bất tiện). Gửi chuẩn: Ảnh → Chia sẻ → Lưu vào Tệp → đính kèm từ Tệp: file .MOV gốc giữ nguyên 1080p (đã thử 20/12). File .mp4 hoặc video nhận qua Zalo thì đã bị nén sẵn (720p), có gửi lại cũng không nét hơn.
 
 ## Cấu hình hiện tại (v5, yêu cầu 2026-12-16)
 - **Định dạng**: dọc 1080x1920, 30fps, H.264, âm thanh AAC stereo 48 kHz, -14 LUFS. **45–60 giây/video.**
