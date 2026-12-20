@@ -120,3 +120,7 @@ Người dùng muốn giọng **thật của mình, không giọng AI**. Nếu v
 - Kịch bản mẫu + danh sách cảnh nên quay: `D:\Edit video MHY\kich_ban_vlog_yen.md` (gợi ý người dùng quay thêm cận hũ yến, rót yến, đóng gói).
 - **Giọng nhân bản**: giọng gốc `D:\Edit video MHY\giong_toi\giong_goc.wav`; đã thử 2 lần (A–G), lần 1 không giống, lần 2 chưa phản hồi. Khi người dùng chọn được → đặt `"voice": {"ref": "<mau_X.wav>"}` làm mặc định ở đây. Không giống → thu riêng 8–10s giọng sạch, hoặc ElevenLabs (người dùng tự nhập API key). Chỉ nhân bản giọng của chính người dùng.
 - Không xoá/ghi đè file gốc của người dùng. Báo trung thực: không tự nghe được âm thanh, chỉ đo bằng số.
+
+## Tiêu đề kiểu kênh mẫu (chị duyệt hướng 20/12/2026)
+- 3,5s đầu: dòng 1 Phudu 900 to (~200px) vàng kem #FFE9A8, bóng nâu; dòng 2 chữ viết tay onts/DancingScript-VF.ttf trắng ~125px, ngay dưới. Font viết tay của Windows (Gabriola, Segoe Script) thiếu dấu tiếng Việt, không dùng. Mẫu: output\20261220_IMG_2285.
+- Cắt bỏ đoạn đầu không có người.
