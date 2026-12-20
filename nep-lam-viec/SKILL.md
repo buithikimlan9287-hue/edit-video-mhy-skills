@@ -1,4 +1,4 @@
----
+﻿---
 name: nep-lam-viec
 description: Nếp làm việc của người dùng — PHẢI đọc đầu tiên ở mọi phiên chat mới và trước khi bắt đầu bất kỳ việc gì. Quy định ngôn ngữ, cách trao đổi, cách làm việc với file, video và công cụ.
 ---
@@ -50,7 +50,7 @@ description: Nếp làm việc của người dùng — PHẢI đọc đầu ti�
 - Không dùng subagent / nghiên cứu sâu trừ khi người dùng yêu cầu.
 - Trả lời ngắn, không nhắc lại nội dung người dùng đã biết.
 - Việc lặp lại nhiều lần → đề xuất viết thành script/skill.
-- Khi phiên đã dài hoặc chuyển sang việc khác hẳn → nhắc người dùng `/compact` hoặc `/clear`.
+- Khi phiên đã dài hoặc chuyển sang việc khác hẳn → **chủ động báo chị mở phiên mới** (chị dặn 20/12/2026), nói ngắn 1 câu ở cuối câu trả lời; có thể nhắc `/compact` hoặc `/clear`.
 - Việc đơn giản → có thể gợi ý người dùng chuyển model nhẹ (Sonnet/Haiku) hoặc hạ effort.
 
 ## 7. Ghi chú bổ sung của người dùng
